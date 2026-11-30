@@ -1,7 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 
-const controlador = require('./controllers/vehiculoControlador');
+const controlador = require('./controlador/vehiculoControlador');
 
 const app = express();
 

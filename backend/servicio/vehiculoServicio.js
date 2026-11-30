@@ -1,4 +1,4 @@
-const repositorio = require('../repositories/vehiculoRepositorio');
+const repositorio = require('../repositorio/vehiculoRepositorio');
 
 function obtenerVehiculos() {
     return repositorio.obtenerVehiculos();

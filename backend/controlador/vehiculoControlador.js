@@ -1,4 +1,4 @@
-const servicio = require('../services/vehiculoServicio');
+const servicio = require('../servicio/vehiculoServicio');
 
 function obtenerVehiculos(peticion, respuesta) {
 
