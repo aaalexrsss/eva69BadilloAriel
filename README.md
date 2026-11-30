@@ -10,16 +10,6 @@ Aplicación realizada con Vue, Node.js y SQLite para registrar y consultar vehí
 
 El impuesto y el código de revisión se calculan en el servidor antes de guardar los vehículos.
 
-## Tecnologías
-
-- Vue 3
-- JavaScript
-- Node.js
-- Express
-- SQLite
-- Fetch
-- CSS
-
 ## Ejecutar backend
 
 - cd backend
@@ -31,7 +21,6 @@ El impuesto y el código de revisión se calculan en el servidor antes de guarda
 - cd frontend
 - npm install
 - npm run dev
-
 
 ## Base de datos
 
